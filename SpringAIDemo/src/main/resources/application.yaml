@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: SpringAIDemo
+
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: llama3.2
+          temperature: 0.4
+
+server:
+  port: 8081
